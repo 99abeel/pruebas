@@ -1,5 +1,3 @@
-
-
 num1 = float(input("Introduce un numero: "))
 num2 = float(input("Introduce otro numero: "))
 
@@ -12,7 +10,7 @@ if num1 == 0:
 
 else:
     division = num1 / num2
-    
+    print("Division: ", division) 
 
 
-print("Suma: ", suma, "Resta: ", resta, "multiplicacion: ", multiplicacion, "Division: ", division)
+print("Suma: ", suma, "Resta: ", resta, "multiplicacion: ", multiplicacion)

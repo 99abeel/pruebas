@@ -1,0 +1,47 @@
+--- % DEDUCCIONES ---
+cc: 4,70
+MEI: 0,13
+DESEMPLEO: 1.55
+FOR PROF: 0,10
+HHEE: 4,70
+
+--- EJERCICIO ---
+SALARIO: 1465
+PAGAS EXTRA (salario base + pagas extra / 12): 261,66
+ANTIGUEDAD: 105
+HORAS EXTRA: 204
+PLUS DE CONVENIO: 90
+QUEBRANTO DE MONEDA: 60
+COMPLEMENTO PRODUCTIVIDAD: 
+TOTAL DEVENGADO (contingencias comunes sin horas extra): 1.981,66
+CONTINGENCIA PROFESIONALES(con horas extra): 2.185,66
+
+--- DEDUCCIONES ---
+CC (total devengado): 90,31
+MEI (total devengado): 2,49
+DESEMPLEO (contingencias profesionales): 32,94
+FOR PROF (contingencias profesionales): 2,12
+HHEE (contingencias profesionales): 9,90
+ANTICIPO (se le resta al total de deducciones): 
+
+IRPF (contingencias profesionales restandole el quebranto): 170,05
+
+TOTAL DEDUCCIONES: 397,81
+
+----------
+
+SALARIO NETO/LIQUIDO A PERCIBIR: 1.727,85
+
+----------
+
+CUOTA EMPRESARIO:
+
+CC:
+MEI:
+DESEMPLEO:
+FOR PROF:
+HORAS EXTRA:
+FOGASA: 
+
+TOTAL: 
+LO QUE CUESTA: 
