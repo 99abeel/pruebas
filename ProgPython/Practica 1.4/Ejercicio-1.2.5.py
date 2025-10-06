@@ -10,10 +10,3 @@ precio_final = precio + iva
 
 print("El precio del producto con iba es", precio_final)
 
-
-
-
-
-
-
-

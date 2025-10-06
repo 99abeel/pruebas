@@ -18,7 +18,7 @@ ancho = 17
 alto = 12.0
 
 op1 = ancho / 2
-op2 = ancho // 2
+
 op3 = alto / 3
 op4 = 1 + 2 * 5
 
